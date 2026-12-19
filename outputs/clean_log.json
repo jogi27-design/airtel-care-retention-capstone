@@ -1,0 +1,18 @@
+{
+  "subscribers_in": 2450,
+  "subscribers_out": 2388,
+  "tickets_in": 3582,
+  "tickets_out": 3568,
+  "rejected": 98,
+  "sha256_run1": {
+    "subscribers.csv": "504488e63e2601077860a252bfa62b99f3833ca7173acb7a1d39b57082dd6ed6",
+    "tickets.csv": "eb56dee8c168ee8e0d0e276900ca3037a5acc7f7de1681fc90fbcd0d531eea37",
+    "monthly_usage.csv": "6b51bf81d2e6cb90c8720156d55b86d9301a6dd8a344550a8077f60c719e0be1"
+  },
+  "sha256_run2": {
+    "subscribers.csv": "504488e63e2601077860a252bfa62b99f3833ca7173acb7a1d39b57082dd6ed6",
+    "tickets.csv": "eb56dee8c168ee8e0d0e276900ca3037a5acc7f7de1681fc90fbcd0d531eea37",
+    "monthly_usage.csv": "6b51bf81d2e6cb90c8720156d55b86d9301a6dd8a344550a8077f60c719e0be1"
+  },
+  "deterministic": true
+}

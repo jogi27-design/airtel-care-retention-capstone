@@ -1,0 +1,5 @@
+{
+  "train_size": 1910,
+  "holdout_size": 478,
+  "holdout_churners": 66
+}

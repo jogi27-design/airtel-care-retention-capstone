@@ -1,0 +1,9 @@
+plan_id,plan_name,active_subscribers
+P01,Mobile Prepaid 299,504
+P02,Mobile Prepaid 479,419
+P03,Mobile Postpaid 599,340
+P04,Mobile Postpaid 999,144
+P05,Fibre 499,340
+P06,Fibre 799,208
+P07,Fibre 1199,102
+P08,Legacy Fibre 399,0

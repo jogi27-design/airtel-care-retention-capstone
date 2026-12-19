@@ -1,0 +1,7 @@
+metric,value,expected,match
+subscriber_count,2388,2388,True
+tickets_90d_sum,3568,3568,True
+high_priority_sum,725,725,True
+churners,331,331,True
+q02_rows,7,7,True
+sorted_ids,True,True,True

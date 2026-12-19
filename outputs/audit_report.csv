@@ -1,0 +1,12 @@
+finding,rows_affected,table
+exact_duplicate,30,raw_subscribers
+stale_duplicate,20,raw_subscribers
+missing_tenure,0,raw_subscribers
+missing_charges,0,raw_subscribers
+missing_support_calls,0,raw_subscribers
+negative_charges,8,raw_subscribers
+impossible_tenure,6,raw_subscribers
+billed_mismatch,73,raw_subscribers
+bad_signup_date,18,raw_subscribers
+orphan_plan_id,7,raw_subscribers
+missing_plan_id,0,raw_subscribers

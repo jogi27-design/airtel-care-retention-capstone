@@ -1,0 +1,6 @@
+{
+  "base_churn_rate": 0.24,
+  "urgency_only_churn_rate": 0.2,
+  "risk_aware_churn_rate": 0.75,
+  "lift_risk_aware": 3.125
+}

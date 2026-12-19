@@ -1,0 +1,4 @@
+strategy,mae_inr,n_rows
+global_mean,214.1934,60
+global_median,209.6667,60
+plan_median,50.0,60

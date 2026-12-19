@@ -1,0 +1,4 @@
+max_attempts,accepted,rejected,api_calls,prompt_chars
+1,230,70,300,85347
+2,293,7,370,109014
+3,293,7,377,111354

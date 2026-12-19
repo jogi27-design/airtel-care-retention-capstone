@@ -1,0 +1,4 @@
+rule,flagged
+chosen_iqr,160
+stricter_iqr,254
+looser_z3,64

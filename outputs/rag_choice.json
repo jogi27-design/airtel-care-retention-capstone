@@ -1,0 +1,7 @@
+{
+  "strategy": "article",
+  "k": 3,
+  "threshold": 0.3,
+  "wrong_answers": 0,
+  "over_refusals": 8
+}

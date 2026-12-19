@@ -1,0 +1,3 @@
+field,role,use_in_train
+cancellation_reason,post_outcome_label,False
+retention_offer_declined,post_outcome_label,False

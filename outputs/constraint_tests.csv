@@ -1,0 +1,6 @@
+test_name,result,detail
+dup_subscriber,blocked,UNIQUE constraint failed
+bad_plan,blocked,FOREIGN KEY constraint failed
+orphan_ticket,blocked,FOREIGN KEY constraint failed
+bad_priority,blocked,CHECK constraint failed
+negative_usage,blocked,CHECK constraint failed
